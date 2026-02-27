@@ -7,12 +7,7 @@
 // container_parent -> row_parents 
 
 // define non-created element (grid); everything else will be created 
-let grid = document.querySelector(".grid");
-// let rows = document.querySelector("rows"); 
-
-
-// let item = document.createElement("div");
-// item.classList.add("items");
+let grid = document.querySelector(".grid"); // need to use (.) to look for classes in div names 
 
 for (y=0; y<16;y++){
     let row = document.createElement("div");
@@ -22,10 +17,17 @@ for (y=0; y<16;y++){
         let item = document.createElement("div");
         row.appendChild(item)
         console.log("Item added to row" + [i]);
+        // create an event listener for each square 
+        item.addEventListener('mouseover', (event) => {
+            event.target.style.backgroundColor="red";
+        });
+        item.addEventListener('mouseout', (event) => {
+            event.target.style.backgroundColor="";
+        });
+        
         item.classList.add("items");
-        }
     };
-
+    };
 
 
 
