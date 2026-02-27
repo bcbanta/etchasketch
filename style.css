@@ -1,0 +1,36 @@
+body{
+    display:flex;
+    /* flex-direction: row; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* flex-wrap: wrap; */
+
+}
+
+.grid{
+    border-style: solid;
+    border-color: black;
+    border-width: 1px;
+}
+
+.rows{
+    /* background-color:grey; */
+    display:flex;
+    flex-direction: row;
+    /* border-color: royalblue;
+    border-width: 5px; */
+    /* width: 200px; */
+    height: 100px;    
+}
+
+.items{
+    background-color:whitesmoke;
+    display:flex;
+    /* justify-content: flex-end; */
+    border-style: solid;
+    border-color: black;
+    border-width: 1px;
+    width: 100px;
+    height: 100px;     
+}
+
